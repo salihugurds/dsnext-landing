@@ -20,6 +20,7 @@ import IssueTwoPage from "./pages/community/IssueTwoPage";
 import IssueThreePage from "./pages/community/IssueThreePage";
 import IssueFourPage from "./pages/community/IssueFourPage";
 import IssueFivePage from "./pages/community/IssueFivePage";
+import IssueSixPage from "./pages/community/IssueSixPage";
 import BlogPage from "./pages/blog";
 import BlogDetailPage from "./pages/blog/[slug]";
 import BulletinPage from "./pages/bulletin";
@@ -61,6 +62,7 @@ function App() {
               <Route path="/community/issue-03" element={<IssueThreePage />} />
               <Route path="/community/issue-04" element={<IssueFourPage />} />
               <Route path="/community/issue-05"element={<IssueFivePage />}/>
+              <Route path="/community/issue-06"element={<IssueSixPage />}/>
 
             </Routes>
           </main>
