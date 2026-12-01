@@ -13,7 +13,6 @@ import LeadershipDetail from "./pages/about/LeadershipDetail";
 import ClientDetail from "./pages/about/ClientDetail";
 import ScrollToHandler from "./utils/ScrollToHandler";
 import ExpertiseDetailPage from "./pages/expertise/[slug]";
-import { Button } from "./components/shared";
 import CommunityPage from "./pages/community";
 import IssueOnePage from "./pages/community/IssueOnePage";
 import IssueTwoPage from "./pages/community/IssueTwoPage";
