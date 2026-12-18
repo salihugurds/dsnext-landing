@@ -78,14 +78,14 @@ const Footer: React.FC = () => {
                   Industries
                 </Link>
               </li>
-              <li>
+              {/* <li>
                 <Link
                   to="/people"
                   className="text-gray-400 hover:text-white transition-colors"
                 >
                   Our People
                 </Link>
-              </li>
+              </li> */}
               <li>
                 <Link
                   to="/about"

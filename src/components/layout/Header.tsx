@@ -37,7 +37,7 @@ const Header: React.FC = () => {
         { text: "Retail", href: "/industries/retail" },
       ],
     },
-    { text: "Our People", href: "/people" },
+    // { text: "Our People", href: "/people" },
     {
       text: "About Us",
       href: "/about",
